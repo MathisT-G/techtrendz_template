@@ -33,17 +33,20 @@ $adminMenu = [
             <ul class="nav nav-pills flex-column mb-auto">
                 <?php foreach ($adminMenu as $page => $titre) { ?>
                     <li class="nav-item"><a href="<?= $page; ?>" class="nav-link text-white <?php if (basename($_SERVER['SCRIPT_NAME']) === $page) {
-                                                                                        echo 'active';
-                                                                                    } ?>"><?= $titre; ?></a></li>
+                    echo 'active';
+                   } ?>"><?= $titre; ?>
+                   </a>
+                   </li>
                 <?php } ?>
             </ul>
             <hr>
             <div class="dropdown">
                 <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
-                    <strong><?= $_SESSION["user"]["first_name"]; ?></strong>
+                    <strong><?= $_SESSION["user"]["first_name"]; 
+                    ?></strong>
                 </a>
                 <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
-                    <li><a class="dropdown-item" href="/logout.php">Déconnexion</a></li>
+                    <li><a class="dropdown-item" href="../logout.php">Déconnexion</a></li>
                 </ul>
             </div>
         </div>
